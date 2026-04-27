@@ -1,0 +1,33 @@
+body {
+    background-color: white;
+}
+
+table {
+    border-collapse: collapse;
+    width: 850px;
+    margin: auto;
+    font-family: "Times New Roman";
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+.hijau1 {
+    background-color: #1DE9B6;
+}
+
+.hijau2 {
+    background-color: #01eed0;
+}
+
+.kuning {
+    background-color: yellow;
+    text-align: left;
+}
